@@ -1,0 +1,33 @@
+# Keil / ARM-MDK 编译产物
+MDK-ARM/My_BootLoader/
+*.o
+*.crf
+*.d
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+*.lnp
+*.dep
+*.iex
+*.build_log.htm
+*.htm
+EventRecorderStub.scvd
+
+# Keil 个人界面/窗口布局（含本机路径，每台机器不同）
+*.uvguix
+*.uvguix.*
+
+# 备份文件
+*.bak
+*.bak-*
+*.orig
+*.rej
+
+# 本地日志
+.vscode/*.log
+
+# 编辑器/工具临时锁文件
+.dsh-ops-update-*.lock
