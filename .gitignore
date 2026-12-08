@@ -31,3 +31,4 @@ EventRecorderStub.scvd
 
 # 编辑器/工具临时锁文件
 .dsh-ops-update-*.lock
+*.log.lock
